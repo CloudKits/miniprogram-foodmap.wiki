@@ -23,7 +23,7 @@
 
 文件路径: `miniprogram/config.js`
 
-```
+```javascript
 module.exports = {
   "appName":"深圳美食图鉴", // 小程序名称，将会在分享时使用这个名称，建议和 app.json 中的配置保持一致；
   "mtaAppID": "500668228", // mta.qq.com 中创建项目的 appid
