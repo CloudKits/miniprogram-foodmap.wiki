@@ -3,9 +3,10 @@
 ├── LICENSE    # 开源协议
 ├── README.md  # 项目说明
 ├── cloudfunctions  # 小程序·云开发，云函数目录
-│   └── checkUserAuth # 检测管理员身份的小程序
-│       ├── index.js
-│       └── package.json
+│   |── checkUserAuth # 检测管理员身份的小程序
+│   |   ├── index.js
+│   |   └── package.json
+|    —— getUserOpenId # 获取用户的 openID
 ├── miniprogram # 小程序代码
 │   ├── app.js # 小程序 app.js
 │   ├── app.json # 小程序配置文件 app.json 
