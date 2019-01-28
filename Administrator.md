@@ -12,3 +12,9 @@
 https://github.com/CloudKits/miniprogram-foodmap/blob/921e37ab7733fde4d6ac98e3e7dcb2663e972210/cloudfunctions/checkUserAuth/index.js#L10-L12
 
 如果需要添加新的管理员，只需要将对应用户的 openID 添加到这个数组中即可。
+
+## 如何获取 openID ？
+
+在小程序首页，长按 「管理入口」，当你看到「openID已复制」时，你的 openID 就已经复制到了你的剪贴板中，使用微信的文件传输助手将其发送到电脑上，粘贴到云函数中即可。
+
+![](https://postimg.aliavv.com/201810/ldstb.jpg)
