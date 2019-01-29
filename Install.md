@@ -50,7 +50,7 @@
 
 ## 添加管理员
 
-你可以通过长按小程序的管理入口来获取到你的 openID ，然后将你的 openID 填写到 `/cloudfunctions/checkUserAuth/index.js ` 文件中，再重新部署函数即可。
+你可以通过长按小程序的管理入口来获取到你的 openID ，然后将你的 openid 添加到 `checkUserAuth` 云函数的环境变量 `ADMIN` 中。
 
 添加管理员的相关信息请参见：https://github.com/CloudKits/miniprogram-foodmap/wiki/Administrator
 
