@@ -33,7 +33,7 @@ module.exports = {
   "center_longitude": 113.921736, // 地图中心点的经度
   "center_latitude": 22.538017, // 地图中心点的纬度
   "dynamic_title":true, // 是否开启动态标题，开启状态下，会根据店铺名称设置对应页面的标题
-  "hide_admin":true // 是否默认隐藏管理入口，如果设置为 true, 则进入时，需要通过长按查看全部来显示管理入口。
+  "show_admin":true // 是否默认显示管理入口，如果设置为 false, 则进入时，需要通过长按查看全部来显示管理入口。
 }
 ```
 
