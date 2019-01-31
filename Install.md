@@ -36,6 +36,14 @@
 
 ![数据库](https://postimg.aliavv.com/mweb/2019/01/28/15486672073362.jpg)
 
+其中，**store**的权限设置需要设置为**所有用户可读，仅创建者及管理员可写**
+
+![](https://ws2.sinaimg.cn/large/006tNc79ly1fzq1ts4u2cj30yw0mwab4.jpg)
+
+而 **userInfo** 设置为 **仅创建者及管理员可读写**
+
+![](https://ws1.sinaimg.cn/large/006tNc79ly1fzq1u1r2clj30z80l2dgp.jpg)
+
 ## 部署云函数
 
 创建完成集合后，关闭云开发控制台，进入小程序开发者工具，找到 **checkUserAuth** 和 **getUserOpenID**，在目录上右击，点击「上传并部署」（**也可能是创建并部署**），部署云函数。
