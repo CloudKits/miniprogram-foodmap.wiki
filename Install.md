@@ -42,8 +42,7 @@
 
 而 **userInfo** 设置为 **仅创建者及管理员可读写**
 
-![](https://ws1.sinaimg.cn/large/006tNc79ly1fzq1u1r2clj30z80l2dgp.jpg)
-
+![](https://ws4.sinaimg.cn/large/006tNc79ly1fzrf5s1jp4j30ym0ksjs8.jpg)
 ## 部署云函数
 
 创建完成集合后，关闭云开发控制台，进入小程序开发者工具，找到 **checkUserAuth** 和 **getUserOpenID**，在目录上右击，点击「上传并部署」（**也可能是创建并部署**），部署云函数。
